@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} | CA Atik Bhayani &amp; Associates</title>
+<meta name="description" content="{{SUMMARY}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{SUMMARY}}">
+<meta name="theme-color" content="#4a0638">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+@media (max-width:720px){
+[style*="px 64px"]{padding-left:20px!important;padding-right:20px!important}
+h1{font-size:38px!important}
+h2{font-size:30px!important}
+}
+html{scroll-behavior:smooth}
+.art p{font-size:18px;line-height:1.75;color:#2D2030;margin:0 0 18px}.art h2{font-size:26px;margin:36px 0 14px;color:#4A0638}.art h3{font-size:21px;margin:28px 0 10px;color:#4A0638}.art li{font-size:18px;line-height:1.7;margin-bottom:8px}.art a{color:#4A0638;text-decoration:underline}
+
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1E1220;background:#FAF8FB}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.8}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0}
+p{margin:0}
+</style>
+
+</head>
+<body>
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:20px 64px;border-bottom:1px solid #E6DCE8;background:#FAF8FB">
+<a href="{{ROOT}}" style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#4A0638">CA Atik Bhayani &amp; Associates</span><span style="font-size:12px;color:#5B4A5E;letter-spacing:.08em;text-transform:uppercase">Chartered Accountants</span></a>
+<div style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px;font-weight:500"><a href="{{ROOT}}#services">Services</a><a href="{{ROOT}}#calendar">Compliance calendar</a><a href="{{ROOT}}articles/">Insights</a><a href="{{ROOT}}#contact" style="background:#4A0638;color:#fff;padding:12px 22px;border-radius:8px">Contact us</a></div>
+</div>
+<main style="max-width:760px;margin:0 auto;padding:64px 24px 80px">
+<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8A5A12;font-weight:600">{{TAG}} · {{DATE}}</div>
+<h1 style="font-size:42px;line-height:1.15;font-weight:700;color:#4A0638;margin:14px 0 32px">{{TITLE}}</h1>
+<div class="art">
+{{BODY}}
+</div>
+<p style="font-size:14px;line-height:1.6;color:#5B4A5E;margin-top:48px;border-top:1px solid #E6DCE8;padding-top:20px">This article is for general information only and is not professional advice. Please consult us before acting on it.</p>
+<a href="{{ROOT}}articles/" style="font-weight:600;color:#4A0638">← All articles</a>
+</main>
+<div style="background:#1E1220;color:#BFA9BC;padding:36px 64px;font-size:14px">© {{YEAR}} CA Atik Bhayani &amp; Associates · Chartered Accountants</div>
+</body>
+</html>
